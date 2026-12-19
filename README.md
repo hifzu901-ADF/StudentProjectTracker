@@ -11,3 +11,4 @@ The project is developed using Django.
 Students can be added to the system.
 Students can be assigned to projects.
 GitHub commits are tracked through the GitHub API.
+Project checkpoints are used to monitor progress.
