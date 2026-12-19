@@ -1,3 +1,4 @@
 # Student Project Tracker
 
 A Django application for tracking student project progress using GitHub API.
+Project setup completed.
