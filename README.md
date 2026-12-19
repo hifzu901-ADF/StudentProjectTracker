@@ -2,3 +2,4 @@
 
 A Django application for tracking student project progress using GitHub API.
 Project setup completed.
+Student records added.
