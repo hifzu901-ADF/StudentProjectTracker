@@ -8,3 +8,4 @@ membership completed.
 projects completed.
 This project is a Student Project Progress Tracker.
 The project is developed using Django.
+Students can be added to the system.
