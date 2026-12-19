@@ -5,3 +5,4 @@ Project setup completed.
 Student records added.
 Dashboard completed.
 membership completed.
+projects completed.
