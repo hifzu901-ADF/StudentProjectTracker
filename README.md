@@ -7,3 +7,4 @@ Dashboard completed.
 membership completed.
 projects completed.
 This project is a Student Project Progress Tracker.
+The project is developed using Django.
