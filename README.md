@@ -6,3 +6,4 @@ Student records added.
 Dashboard completed.
 membership completed.
 projects completed.
+This project is a Student Project Progress Tracker.
